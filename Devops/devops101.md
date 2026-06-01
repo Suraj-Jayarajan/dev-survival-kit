@@ -69,7 +69,7 @@ Phases:
 - Developers - develop. if they require Infra, docker , Git, k8 etc pass the requiement to DevOps Engg.
 - QE Engineers - Tests Develpers stories
 - DBA - Maintain Database
-- DevOps Engineers
-- Release Mangers (Optional)
-- SRE
-- Techical Writers
+- DevOps Engineers: Coordinate with developers, QE, DBA to ensure that the code is built Ci/CD pipelines
+- Release Mangers (Optional) - Manages Release
+- SRE - Ensure uptime, performance and reliability Post releas
+- Techical Writers - Create documentation for the software, API's etc
