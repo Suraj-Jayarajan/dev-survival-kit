@@ -1,0 +1,114 @@
+/* This is a comment */
+
+/* -- Basic Syntax -- */ /*
+selector : { 
+    property : value;
+    property : value;
+    .
+    .
+}  
+/* -- /Basic Syntax -- */
+
+/* -- Selectors -- */ /*
+* : universal selector
+
+element : element selector
+#id_name : id selector
+.classname : class selector
+elementA elementB : decendent selector
+selector, selector: group selector
+elementA > elementB: Child Selector
+elementA ~ elementB: Sibling Selector
+elementA + elementB: adjecent selector
+element[attr] : attribute selector
+element[attrA="value"]: selects attribute with specific value
+element[attrA*="value"]: selects element with attribute A containing any instance of value
+elememt[attrA~="value"]: selects element with attribute A containing excatly one whitespace seperated instance of value
+/* -- /Selectors -- */
+
+/* -- Psuedo Elements -- */ /*
+element::before
+element::after
+element::first-letter
+element::first-line
+element::selection
+/* -- /Psuedo ELements -- */
+
+/* -- Psuedo Classes -- */ /*
+element:hover
+element:active
+element:focus
+element:visited
+element:valid
+element:checked
+element:disabled
+element:enabled
+elemnet:has()
+element:not()
+element:first
+element:first-child
+element:first-of-type
+element:last
+element:last-child
+element:last-of-type
+element:nth-child()
+element:nth-of-type()
+element:nth-last-type()
+element:nth-last-of-type()
+element:only-child
+element:only-of-type
+/* -- Psuedo Classes -- */
+
+/* -- Cascade and Conflicts -- */
+span {
+  background: red;
+}
+
+span {
+  /* this is a conflict */
+  background: blue; /* the bottom most rule in the cascade is applied */
+}
+/* -- /Cascade and Conflicts -- */
+
+/* -- Inheritance -- */ /* 
+    A rule applied to a parent element is automatically applied to
+    all its child.
+    but if the child elements has any rule of there own, those rule will override
+    the inherited rule
+/* -- /Inheritance -- */
+
+/* -- Specificity -- */ /* 
+    Every css rule is given a ranking based on selectors known as specificity. So in case
+    of conflicts the rule with greater specificity wins.
+
+    ID - 100 points
+    Classes, attribute or pseduo-classes - 10 points
+    Elements or pseudo elements - 1 point
+    * - 0 points
+/* -- /Specificity -- */
+
+/* -- The Important Exception -- */ /*
+    important property in CSS means that all subsequent rules on an element are to be ignored, 
+    and the rule denoted by ! important is to be applied. 
+    This rule overrides all previous styling rules 
+    ​-- the ! important property increases its priority. */
+.bg-red {
+  background: red !important;
+}
+/* -- /The Important Exception -- */
+
+/* -- The Box Model -- */ /*
+-------------------------------------
+|Margin                             |
+|    |`````````````````````````|    |
+|    | padding                 |    |
+|    |    |`````width`````|    |    |
+|    |  height content    |    |    |
+|    |    |_______________|    |    |
+|    |                         |    |
+|    |_________________________|    |
+|                                   |
+|___________________________________| 
+
+margin overlap
+/* -- /The Box Model -- */
