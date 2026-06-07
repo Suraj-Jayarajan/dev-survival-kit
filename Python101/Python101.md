@@ -241,17 +241,17 @@ intRes, stringRes, listRes = fnName(1, '2')  # Using default value for param3
 intRes, stringRes, listRes = fnName(c=list[2,2], a=1, b="dfsd")  # Using keyword arguments
 
 
-def total(*numbers):
-    print(numbers)   # Tuple
-    return sum(numbers)
+def total(*args):
+    print(args)   # Tuple
+    return sum(args)
 
 print(total(1, 2, 3, 4))  # Output: 10
 
 
-def user_info(**data):
-    print(data)  # Dictionary
+def user_info(**kwargs):
+    print(kwargs)  # Dictionary
 
-user_info(name="Alice", age=30)
+user_info(name="Alice", age=30) # Output: {"name":"Alice", "age":30}
 
 
 ```
@@ -376,6 +376,7 @@ print(ClassName.static_method(10, 20))  # Calling static method
   - Public: No underscore (e.g., `instance_variable`)
   - Protected: Single underscore (e.g., `_protected_variable`) - This is a convention to indicate the programmer should not access this variable directly, but it is still accessible from outside the class.
   - Private: Double underscore (e.g., `__private_variable`) - This triggers name mangling (the variable is renamed internally by python to `_ClassName__private_variable`), making it less accessible but not truly private.
+  
 - Class variables are not static variables in the traditional sense, but they can be used to achieve similar functionality. They are shared across all instances of the class, and modifying them through the class will affect all instances that reference it.
 - Python does not have true constants, but expects developer decipline by convention
   ```python
